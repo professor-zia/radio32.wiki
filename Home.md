@@ -5,7 +5,11 @@ Due to the development of Arduino-Core-STM32 it has become really easy to write 
 
 Following development boards are being used for experiments and for comparison. Arduino Nano is used for comparison because some of the original code available online and used in experiments was tested on Nano in the past years.
 
+Some helpful videos:
+[https://youtu.be/b1123kz_3MM](https://youtu.be/b1123kz_3MM)
+
 [https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions)
+
 STM32 F 1 03 C 8 T 6
 STM32 - 32 bit
 F - Foundation series

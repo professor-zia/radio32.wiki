@@ -1,5 +1,5 @@
 ### Welcome to the radio32 wiki!
-Hardware and software radio experiments with [STM32F1 and STM32F4](https://en.wikipedia.org/wiki/STM32) based low cost development boards
+# Hardware and software radio experiments with [STM32F1 and STM32F4](https://en.wikipedia.org/wiki/STM32) based low cost development boards
 
 Due to the development of [Arduino Core STM32](https://github.com/stm32duino) it has become really easy to write code and use libraries within the Arduino IDE eco-system, for all of these microcontrollers.
 

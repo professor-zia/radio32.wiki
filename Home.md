@@ -3,7 +3,7 @@
 
 Due to the development of Arduino-Core-STM32 it has become really easy to write code and use libraries within the Arduino IDE eco-system, for all of these microcontrollers.
 
-Development boards being used for experiments and for comparison. Arduino Nano is used for comparison because some of the original code available online and used in experiments was tested on Nano in the past years.
+Following development boards are being used for experiments and for comparison. Arduino Nano is used for comparison because some of the original code available online and used in experiments was tested on Nano in the past years.
 
 [https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions)
 STM32 F 1 03 C 8 T 6

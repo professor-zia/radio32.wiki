@@ -3,7 +3,7 @@
 
 Due to the development of Arduino-Core-STM32 it has become really easy to write code and use libraries within the Arduino IDE eco-system, for all of these microcontrollers.
 
-Following development boards are being used for experiments and for comparison. Arduino Nano is used for comparison because some of the original code available online and used in experiments was tested on Nano in the past years.
+Following development boards are being used for experiments and for comparison. Arduino Nano is used for comparison because some of the original code available online and used in experiments was tested on Nano in the past years. All of these boards can be programmed in Arduino IDE.
 
 ![ATMEGA328P-Nano](https://user-images.githubusercontent.com/68821049/109372605-5dcc2280-7878-11eb-9052-f1f1aeb37156.jpg)
 ![STM32F103C8T6](https://user-images.githubusercontent.com/68821049/109370178-3ae84100-786d-11eb-81c8-2c405ff96eb4.jpg)

@@ -31,3 +31,7 @@ Some helpful videos:
 * 6 - -40C to 85C
 
 * STM32 F 4 01 
+
+Block diagram of STM32F4 based software defined radio (SDR). Minimal hardware, maximal software functions implemented using STM32F4 built-in floating point unit (FPU) and digital signal processing (DSP) hardware.
+
+ 

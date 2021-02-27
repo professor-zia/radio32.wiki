@@ -7,6 +7,8 @@ Following development boards are being used for experiments and for comparison. 
 
 ![STM32L432KCU6](https://user-images.githubusercontent.com/68821049/109367968-931b4500-7865-11eb-8bda-b28790b8bae3.jpg)
 
+[Front](https://user-images.githubusercontent.com/68821049/109367519-497e2a80-7864-11eb-9a48-c996552152c2.jpg) Back
+
 Some helpful videos:
 * [https://youtu.be/b1123kz_3MM](https://youtu.be/b1123kz_3MM)
 * [https://youtu.be/QCdnO43RBK4](https://youtu.be/QCdnO43RBK4)

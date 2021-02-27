@@ -16,6 +16,7 @@ STM32L432KCU6
 Some helpful videos:
 * [https://youtu.be/b1123kz_3MM](https://youtu.be/b1123kz_3MM)
 * [https://youtu.be/QCdnO43RBK4](https://youtu.be/QCdnO43RBK4)
+* [https://youtu.be/rfBeq-Fu0hc](https://youtu.be/rfBeq-Fu0hc)
 
 [https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions)
 

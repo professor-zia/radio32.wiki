@@ -6,7 +6,7 @@ Due to the development of Arduino-Core-STM32 it has become really easy to write 
 Following development boards are being used for experiments and for comparison. Arduino Nano is used for comparison because some of the original code available online and used in experiments was tested on Nano in the past years.
 
 
-![STM32F103C8T6](https://user-images.githubusercontent.com/68821049/109368902-ac71c080-7868-11eb-8daa-541af6935eeb.jpg)
+![STM32F103C8T6](https://user-images.githubusercontent.com/68821049/109370178-3ae84100-786d-11eb-81c8-2c405ff96eb4.jpg)
 ![STM32F401CCU6](https://user-images.githubusercontent.com/68821049/109368906-ad0a5700-7868-11eb-8c65-0915436ac734.jpg)
 ![STM32L432KCU6](https://user-images.githubusercontent.com/68821049/109367968-931b4500-7865-11eb-8bda-b28790b8bae3.jpg) 
 

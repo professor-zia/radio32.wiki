@@ -34,4 +34,4 @@ Some helpful videos:
 
 Block diagram of STM32F4 based software defined radio (SDR). Minimal hardware, maximal software functions implemented using STM32F4 built-in floating point unit (FPU) and digital signal processing (DSP) hardware.
 
- 
+![radio32-block-diagram](https://github.com/professor-zia/radio32/raw/main/radio32-block-diagram.png) 

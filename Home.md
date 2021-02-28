@@ -18,14 +18,14 @@ Some helpful videos:
 * [https://youtu.be/QCdnO43RBK4](https://youtu.be/QCdnO43RBK4)
 * [https://youtu.be/rfBeq-Fu0hc](https://youtu.be/rfBeq-Fu0hc)
 
-[understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions)
-
-[stm32_naming_scheme](https://ziutek.github.io/2018/05/07/stm32_naming_scheme.html)
+* [understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions)
+* [stm32_naming_scheme](https://ziutek.github.io/2018/05/07/stm32_naming_scheme.html)
 
 * **STM32 F 1 03 C 8 T 6**
-* [**STM32** - 32 bit][**F** - Foundation series][**1** - ARM Cortex M3][**03** - Line][**C** - 48 pins][**8** - 64 KB flash][**T** - LQFP][**6** - -40C to 85C]
+* [**STM32** - 32 bit][**F** - Foundation series][**1** - ARM Cortex M3][**03** - Line][**C** - 48 Pins][**8** - 64 KB Flash][**T** - LQFP][**6** - -40C to 85C]
 
-* STM32 F 4 01 
+* **STM32 F 4 01 C C U 6**
+* [**STM32** - 32 bit][**F** - Foundation series][**4** - ARM Cortex M4][**01** - Line][**C** - 48 Pins][**C** - 256 KB Flash][**U** - VFQFPN][**6** - -40C to 85C]
 
 Block diagram of STM32F4 based software defined radio (SDR). Minimal hardware, maximal software functions implemented using STM32F4 built-in floating point unit (FPU) and digital signal processing (DSP) hardware.
 

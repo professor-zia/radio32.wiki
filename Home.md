@@ -8,10 +8,29 @@ Following development boards are being used for experiments and for comparison. 
 ![ATMEGA328P-Nano](https://user-images.githubusercontent.com/68821049/109372605-5dcc2280-7878-11eb-9052-f1f1aeb37156.jpg)
 ![STM32F103C8T6](https://user-images.githubusercontent.com/68821049/109370178-3ae84100-786d-11eb-81c8-2c405ff96eb4.jpg)
 ![STM32F401CCU6](https://user-images.githubusercontent.com/68821049/109368906-ad0a5700-7868-11eb-8c65-0915436ac734.jpg)
+![STM32F411CEU6](https://user-images.githubusercontent.com/68821049/109437820-07d0b980-79f5-11eb-9abb-7e859a7a2554.jpg)
 ![STM32L432KCU6](https://user-images.githubusercontent.com/68821049/109367968-931b4500-7865-11eb-8bda-b28790b8bae3.jpg) 
 
-STM32L432KCU6
-[Front](https://user-images.githubusercontent.com/68821049/109367519-497e2a80-7864-11eb-9a48-c996552152c2.jpg) [Back](https://user-images.githubusercontent.com/68821049/109368908-ad0a5700-7868-11eb-8ea8-8fc200b53737.jpg)
+
+STM32F103C8T6 (Blue Pill Dev Board)
+[Front]
+[Back]
+
+
+STM32F401CCU6 (Old version of Black Pill Dev Board)
+[Front]
+[Back]
+
+
+STM32F411CEU6 (Black Pill Dev Board)
+[Front](https://user-images.githubusercontent.com/68821049/109437821-07d0b980-79f5-11eb-9a5a-121d2cc6204e.jpg)
+[Back](https://user-images.githubusercontent.com/68821049/109437819-07382300-79f5-11eb-967b-49335ae2c082.jpg)
+
+
+STM32L432KCU6 (STM32L432 Nucleo-32 Dev Board)
+[Front](https://user-images.githubusercontent.com/68821049/109367519-497e2a80-7864-11eb-9a48-c996552152c2.jpg) 
+[Back](https://user-images.githubusercontent.com/68821049/109368908-ad0a5700-7868-11eb-8ea8-8fc200b53737.jpg)
+
 
 Some helpful videos:
 * [https://youtu.be/b1123kz_3MM](https://youtu.be/b1123kz_3MM)

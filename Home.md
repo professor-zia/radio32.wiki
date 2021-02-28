@@ -20,15 +20,8 @@ Some helpful videos:
 
 [https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions)
 
-* STM32 F 1 03 C 8 T 6
-* STM32 - 32 bit
-* F - Foundation series
-* 1 - ARM Cortex M3
-* 03 - Line
-* C - 48 pins
-* 8 - 64 KB flash
-* T - LQFP
-* 6 - -40C to 85C
+* **STM32 F 1 03 C 8 T 6**
+* [**STM32** - 32 bit][**F** - Foundation series][**1** - ARM Cortex M3][**03** - Line][**C** - 48 pins][**8** - 64 KB flash][**T** - LQFP][**6** - -40C to 85C]
 
 * STM32 F 4 01 
 

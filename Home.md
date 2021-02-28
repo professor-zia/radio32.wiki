@@ -19,6 +19,7 @@ Some helpful videos:
 * [https://youtu.be/rfBeq-Fu0hc](https://youtu.be/rfBeq-Fu0hc)
 
 [understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions)
+
 [stm32_naming_scheme](https://ziutek.github.io/2018/05/07/stm32_naming_scheme.html)
 
 * **STM32 F 1 03 C 8 T 6**

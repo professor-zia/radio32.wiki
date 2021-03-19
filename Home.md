@@ -32,10 +32,11 @@ STM32L432KCU6 (STM32L432 Nucleo-32 Dev Board)
 [Back](https://user-images.githubusercontent.com/68821049/109368908-ad0a5700-7868-11eb-8ea8-8fc200b53737.jpg)
 
 
-Some helpful videos:
+Some helpful videos and web sites:
 * [https://youtu.be/b1123kz_3MM](https://youtu.be/b1123kz_3MM)
 * [https://youtu.be/QCdnO43RBK4](https://youtu.be/QCdnO43RBK4)
 * [https://youtu.be/rfBeq-Fu0hc](https://youtu.be/rfBeq-Fu0hc)
+* [https://hackaday.com/2021/01/20/blue-pill-vs-black-pill-transitioning-from-stm32f103-to-stm32f411/]
 
 [understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions) / [stm32_naming_scheme](https://ziutek.github.io/2018/05/07/stm32_naming_scheme.html)
 

@@ -38,7 +38,7 @@ Some helpful videos and web sites:
 * [https://youtu.be/rfBeq-Fu0hc](https://youtu.be/rfBeq-Fu0hc)
 * [blue-pill-vs-black-pill-transitioning-from-stm32f103-to-stm32f411](https://hackaday.com/2021/01/20/blue-pill-vs-black-pill-transitioning-from-stm32f103-to-stm32f411)
 
-[understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions) / [stm32_naming_scheme](https://ziutek.github.io/2018/05/07/stm32_naming_scheme.html)
+* [understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions) / [stm32_naming_scheme](https://ziutek.github.io/2018/05/07/stm32_naming_scheme.html)
 
 * **STM32 F 1 03 C 8 T 6**
 * [**STM32** - 32 bit][**F** - Foundation series][**1** - ARM Cortex M3][**03** - Line][**C** - 48 Pins][**8** - 64 KB Flash][**T** - LQFP][**6** - -40C to 85C]

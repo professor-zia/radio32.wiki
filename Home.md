@@ -36,7 +36,7 @@ Some helpful videos and web sites:
 * [https://youtu.be/b1123kz_3MM](https://youtu.be/b1123kz_3MM)
 * [https://youtu.be/QCdnO43RBK4](https://youtu.be/QCdnO43RBK4)
 * [https://youtu.be/rfBeq-Fu0hc](https://youtu.be/rfBeq-Fu0hc)
-* [https://hackaday.com/2021/01/20/blue-pill-vs-black-pill-transitioning-from-stm32f103-to-stm32f411/]
+* [blue-pill-vs-black-pill-transitioning-from-stm32f103-to-stm32f411](https://hackaday.com/2021/01/20/blue-pill-vs-black-pill-transitioning-from-stm32f103-to-stm32f411)
 
 [understanding-stm32-naming-conventions](https://www.digikey.com/en/maker/blogs/2020/understanding-stm32-naming-conventions) / [stm32_naming_scheme](https://ziutek.github.io/2018/05/07/stm32_naming_scheme.html)
 
